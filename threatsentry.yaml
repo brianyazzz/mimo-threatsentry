@@ -1,0 +1,22 @@
+# MiMo ThreatSentry — Production Config
+mimo:
+  api_key: "${MIMO_API_KEY}"
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  model: "mimo-v2.5-pro"
+  max_tokens: 4096
+  temperature: 0.1
+  requests_per_minute: 120
+
+collectors:
+  syslog_enabled: true
+  file_paths:
+    - /var/log/auth.log
+    - /var/log/syslog
+  journal_enabled: true
+
+alerts:
+  severity_threshold: "medium"
+
+scan_interval: 60
+batch_size: 100
+output_dir: "./reports"

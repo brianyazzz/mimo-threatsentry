@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+h2{color:#58a6ff;text-align:center}
+.arch{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:30px}
+.box{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:20px;text-align:center}
+.box h3{color:#58a6ff;font-size:1rem;margin:0 0 10px}
+.box ul{list-style:none;padding:0;text-align:left;font-size:0.85rem;color:#8b949e}
+.box ul li{padding:4px 0}
+.box ul li::before{content:"→ ";color:#58a6ff}
+.arrow{text-align:center;color:#3fb950;font-size:1.5rem;padding:20px}
+.center-box{background:linear-gradient(135deg,#1f6feb22,#161b22);border:2px solid #58a6ff;border-radius:12px;padding:30px;text-align:center;grid-column:1/-1}
+.center-box h3{color:#58a6ff;font-size:1.3rem}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:15px;flex-wrap:wrap}
+.flow .step{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px 20px;font-size:0.9rem}
+.flow .arr{color:#3fb950;font-size:1.2rem}
+</style></head><body>
+<h2>🏗️ MiMo ThreatSentry Architecture</h2>
+<div class="arch">
+<div class="box">
+<h3>📥 Collectors</h3>
+<ul>
+<li>Syslog (UDP/TCP:514)</li>
+<li>journald</li>
+<li>Flat files (auth.log)</li>
+<li>CloudTrail S3</li>
+<li>Nginx/Apache logs</li>
+</ul>
+</div>
+<div class="box">
+<h3>⚡ Rule Engine</h3>
+<ul>
+<li>Brute force detection</li>
+<li>SQL injection patterns</li>
+<li>Scanner UA detection</li>
+<li>Rate anomaly alerts</li>
+<li>Zero API calls</li>
+</ul>
+</div>
+<div class="box">
+<h3>🤖 MiMo AI Analyzer</h3>
+<ul>
+<li>Batch threat analysis</li>
+<li>Campaign correlation</li>
+<li>IOC enrichment</li>
+<li>MITRE ATT&CK mapping</li>
+<li>Executive summaries</li>
+</ul>
+</div>
+</div>
+<div class="center-box">
+<h3>🔄 Processing Pipeline</h3>
+<div class="flow">
+<div class="step">Collect</div><span class="arr">→</span>
+<div class="step">Parse</div><span class="arr">→</span>
+<div class="step">Rule Filter</div><span class="arr">→</span>
+<div class="step" style="border-color:#58a6ff">MiMo Analyze</div><span class="arr">→</span>
+<div class="step">Correlate</div><span class="arr">→</span>
+<div class="step">Alert</div><span class="arr">→</span>
+<div class="step">Report</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+.term{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;max-width:900px}
+.prompt{color:#3fb950}.cmd{color:#58a6ff}.out{color:#8b949e}.red{color:#f85149}.yellow{color:#d29922}.green{color:#3fb950}
+.line{margin:4px 0;white-space:pre}
+h2{color:#58a6ff;margin-bottom:20px}
+</style></head><body>
+<h2>$ threatsentry scan</h2>
+<div class="term">
+<div class="line"><span class="prompt">❯</span> <span class="cmd">threatsentry scan -c threatsentry.yaml</span></div>
+<div class="line"></div>
+<div class="line"><span class="out">╭────── Threat Summary ──────╮</span></div>
+<div class="line"><span class="out">│</span> <span class="red">CRITICAL</span>  <span class="out">│</span>      <span class="red">3</span> <span class="out">│</span></div>
+<div class="line"><span class="out">│</span> <span class="yellow">HIGH</span>      <span class="out">│</span>      <span class="yellow">7</span> <span class="out">│</span></div>
+<div class="line"><span class="out">│</span> MEDIUM    <span class="out">│</span>     12 <span class="out">│</span></div>
+<div class="line"><span class="out">│</span> <span class="green">LOW</span>       <span class="out">│</span>      <span class="green">5</span> <span class="out">│</span></div>
+<div class="line"><span class="out">╰───────────────────────────╯</span></div>
+<div class="line"></div>
+<div class="line">Logs processed: 24,891</div>
+<div class="line">Threats found:  <span class="red">27</span></div>
+<div class="line">Tokens used:    12,847</div>
+<div class="line"></div>
+<div class="line"><span class="red">🔴 [CRITICAL]</span> SQL injection from 10.0.0.42 → /api/users</div>
+<div class="line"><span class="red">🔴 [CRITICAL]</span> Lateral movement: 10.0.0.15 → 10.0.0.99 (SSH)</div>
+<div class="line"><span class="red">🔴 [CRITICAL]</span> Data exfiltration: 2.3GB outbound to 185.x.x.x</div>
+<div class="line"><span class="yellow">🟠 [HIGH]</span>     Brute force: 847 attempts from 45.33.32.156</div>
+<div class="line"><span class="yellow">🟠 [HIGH]</span>     Scanner detected: sqlmap/1.8 from 10.0.0.88</div>
+<div class="line"><span class="yellow">🟠 [HIGH]</span>     C2 beacon: periodic 443→185.x.x.x (60s interval)</div>
+<div class="line"></div>
+<div class="line"><span class="out">AI Summary: Detected coordinated attack campaign targeting</span></div>
+<div class="line"><span class="out">web infrastructure. SQL injection → privilege escalation →</span></div>
+<div class="line"><span class="out">lateral movement → data exfiltration kill chain identified.</span></div>
+<div class="line"><span class="out">Recommend immediate firewall lockdown of 45.33.32.156.</span></div>
+</div>
+</body></html>

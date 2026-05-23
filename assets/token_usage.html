@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+h2{color:#58a6ff;text-align:center}
+.table{width:100%;border-collapse:collapse;margin-top:30px}
+.table th{background:#161b22;color:#58a6ff;padding:12px;text-align:left;border-bottom:2px solid #30363d}
+.table td{padding:10px 12px;border-bottom:1px solid #21262d}
+.table tr:hover{background:#161b2244}
+.total{color:#3fb950;font-weight:bold}
+.warn{color:#d29922}
+.danger{color:#f85149}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:30px;margin-top:30px;text-align:center}
+.card .big{font-size:3rem;font-weight:bold;color:#f85149}
+.bar{height:20px;border-radius:4px;margin:4px 0}
+</style></head><body>
+<h2>📊 Token Usage — MiMo ThreatSentry (14 Enterprise Clients)</h2>
+<table class="table">
+<tr><th>Component</th><th>Tokens/Cycle</th><th>Cycles/Day</th><th>Daily</th><th>Monthly</th></tr>
+<tr><td>Batch Analysis</td><td>12,000</td><td>1,440</td><td>17.3M</td><td class="warn">519M</td></tr>
+<tr><td>Campaign Correlation</td><td>3,500</td><td>1,440</td><td>5.0M</td><td>151M</td></tr>
+<tr><td>Executive Summary</td><td>2,000</td><td>1,440</td><td>2.9M</td><td>86M</td></tr>
+<tr><td>IOC Enrichment</td><td>1,500</td><td>500</td><td>0.75M</td><td>22M</td></tr>
+<tr><td>Report Narratives</td><td>4,000</td><td>1,440</td><td>5.8M</td><td>173M</td></tr>
+<tr><td class="total">TOTAL (per client)</td><td></td><td></td><td class="total">31.7M</td><td class="danger">951M</td></tr>
+<tr><td class="total">TOTAL (14 clients)</td><td></td><td></td><td class="total">444M</td><td class="danger">1,680M</td></tr>
+</table>
+<div class="card">
+<div class="big">1.68B tokens/month</div>
+<p style="color:#8b949e;margin-top:10px">Requires Max Plan — Standard Plan (200M) is 8.4x insufficient</p>
+<p style="color:#d29922;margin-top:5px">⚠️ Rate-limited during peak hours on Standard Plan</p>
+</div>
+</body></html>

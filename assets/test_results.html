@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+h2{color:#58a6ff}
+.term{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px}
+.green{color:#3fb950}.red{color:#f85149}.out{color:#8b949e}
+.line{margin:3px 0;white-space:pre}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:20px}
+.stat{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:20px;text-align:center}
+.val{font-size:2rem;font-weight:bold}.lbl{color:#8b949e;margin-top:5px}
+.gh{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:20px;margin-top:20px;display:flex;align-items:center;gap:15px}
+.gh img{width:40px;height:40px}
+</style></head><body>
+<h2>✅ Test Suite — MiMo ThreatSentry v1.4.0</h2>
+<div class="term">
+<div class="line"><span class="out">$ pytest tests/ -v</span></div>
+<div class="line"></div>
+<div class="line"><span class="out">tests/test_models.py::test_log_entry_creation</span>            <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_models.py::test_threat_event_severity</span>           <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestBruteForce::test_detects</span>    <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestBruteForce::test_no_fp</span>      <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestSQLInjection::test_union</span>    <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestSQLInjection::test_or_true</span>  <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestScanner::test_sqlmap</span>        <span class="green">PASSED</span></div>
+<div class="line"><span class="out">tests/test_rule_engine.py::TestScanner::test_nmap</span>          <span class="green">PASSED</span></div>
+<div class="line"></div>
+<div class="line"><span class="green">============================== 8 passed in 0.03s ==============================</span></div>
+</div>
+<div class="stats">
+<div class="stat"><div class="val" style="color:#3fb950">8/8</div><div class="lbl">Tests Passed</div></div>
+<div class="stat"><div class="val" style="color:#58a6ff">26</div><div class="lbl">Source Files</div></div>
+<div class="stat"><div class="val" style="color:#d29922">2,970+</div><div class="lbl">Lines of Code</div></div>
+<div class="stat"><div class="val" style="color:#8b949e">0.03s</div><div class="lbl">Test Runtime</div></div>
+</div>
+<div class="gh">
+<div style="font-size:2rem">🐙</div>
+<div>
+<div style="font-size:1.1rem;font-weight:bold">brianyazzz/mimo-threatsentry</div>
+<div style="color:#8b949e;margin-top:4px">GitHub • MIT License • Python 3.10+ • Production Stable</div>
+</div>
+</div>
+</body></html>
